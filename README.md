@@ -2,7 +2,7 @@
 
 A real-time currency converter that fetches live exchange rates using the ExchangeRate API.
 
-## Feature
+## Features
 
 - Convert between currencies in real time using live exchange rates
 - Dynamically populated currency dropdowns from a JavaScript country-code map
